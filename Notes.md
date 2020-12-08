@@ -42,7 +42,7 @@
 
 ### Stratum-1 + proxies
 
-- TODO Bob, review by Kenneth, help from Thomas?
+- TODO Bob, review by Kenneth, help from Axel?
 - by Jan 8, ~5h of work?
 - session for Wed Jan 27
 - notes
