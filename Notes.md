@@ -46,6 +46,7 @@
 - by Jan 8, ~5h of work?
 - session for Wed Jan 27
 - notes
+  - GeoIP, requires creating account + providing `CVMFS_GEO_LICENSE_KEY`
   - cron job for updates
   - separate VM for proxy
 - **homework**
