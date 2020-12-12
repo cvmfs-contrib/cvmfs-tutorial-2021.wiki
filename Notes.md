@@ -28,6 +28,7 @@
   - terminology
   - pictures
 - refer to CVMFS docs + Jakob's talk
+- "end goal" of the tutorial/exercises
 
 ### Getting started
 
@@ -74,6 +75,7 @@
 - scope:
   - network config (firewall, etc.)
   - required resources (cores, bandwidth, memory, # Stratum-1 servers)
+  - keys
 
 ### Advanced topics
 
